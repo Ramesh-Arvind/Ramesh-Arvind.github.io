@@ -30,7 +30,7 @@ title: Home
   </a>
   <a class="card" href="/publications/">
     <h3>Publications</h3>
-    <p class="muted">A paper at ICML 2026, two journal papers, and a new preprint on AI agents.</p>
+    <p class="muted">Papers at ICML 2026 and in a NeurIPS 2026 competition, two journal papers, and a new preprint on AI agents.</p>
   </a>
   <a class="card" href="/blog/">
     <h3>Writing</h3>

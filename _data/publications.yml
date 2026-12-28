@@ -1,3 +1,18 @@
+- key: naagarajan2026choosing
+  title: "Choosing Small Adjustments to a Building Controller by Their Predicted Effect"
+  authors: "Ramesh Arvind Naagarajan, Stefan Streif"
+  venue: "The Smart Buildings Challenge, NeurIPS 2026 Competition"
+  year: 2026
+  month: December
+  url: "https://openreview.net/forum?id=SU1jQTb2HF"
+  link_label: "OpenReview"
+  abstract_short: >-
+    A hand-written controller runs the heating and cooling of a building. A
+    learned selector may add one small change for an hour when it expects a
+    benefit. In simulations of new buildings this brought a small gain, mostly
+    through better comfort.
+  tags: [Building Control, Reinforcement Learning, NeurIPS]
+
 - key: naagarajan2026structural
   title: "Structural Baselines Matter for Agent Failure Detection and Attribution"
   authors: "Ramesh Arvind Naagarajan, Stefan Streif"
@@ -28,8 +43,8 @@
   tags: [Explainable AI, Model Predictive Control, Causality, ICML]
 
 - key: naagarajan2025greenhouse
-  title: "Enhancing greenhouse management with interpretable AI: a natural-language interface for advanced and optimization-based control"
-  authors: "Ramesh Arvind Naagarajan, Kiran Kumar Sathyanarayanan, Nadja Bauer, Stefan Streif"
+  title: "Enhancing greenhouse management with interpretable AI: A natural language interface for advanced and optimization-based control"
+  authors: "Ramesh Arvind Naagarajan, Stefan Streif"
   venue: "Smart Agricultural Technology"
   year: 2025
   month: August

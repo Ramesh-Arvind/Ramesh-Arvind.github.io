@@ -45,18 +45,21 @@ Technology, India. *2013 – 2018.*
 
 ## Publications and preprints
 
-1. **R. A. Naagarajan**, S. Streif. *Structural Baselines Matter for Agent
+1. **R. A. Naagarajan**, S. Streif. *Choosing Small Adjustments to a Building
+   Controller by Their Predicted Effect.* The Smart Buildings Challenge, NeurIPS
+   2026 Competition. [OpenReview](https://openreview.net/forum?id=SU1jQTb2HF).
+2. **R. A. Naagarajan**, S. Streif. *Structural Baselines Matter for Agent
    Failure Detection and Attribution.* Preprint, October 2026.
    [arXiv:2610.16661](https://arxiv.org/abs/2610.16661).
-2. **R. A. Naagarajan**, Z. Wagner, S. Streif. *Hierarchical Causal Abduction:
+3. **R. A. Naagarajan**, Z. Wagner, S. Streif. *Hierarchical Causal Abduction:
    A Foundation Framework for Explainable Model Predictive Control.* ICML 2026.
    [arXiv:2605.10624](https://arxiv.org/abs/2605.10624).
-3. **R. A. Naagarajan**, K. K. Sathyanarayanan, N. Bauer, S. Streif.
-   *Enhancing greenhouse management with interpretable AI: a natural-language
+4. **R. A. Naagarajan**, S. Streif.
+   *Enhancing greenhouse management with interpretable AI: A natural language
    interface for advanced and optimization-based control.* Smart Agricultural
    Technology, 2025.
    [DOI](https://doi.org/10.1016/j.atech.2025.101041).
-4. **R. A. Naagarajan**, K. K. Sathyanarayanan, N. Bauer, S. Streif.
+5. **R. A. Naagarajan**, K. K. Sathyanarayanan, N. Bauer, S. Streif.
    *Automated analysis and textual summarization of time-varying references in
    advanced greenhouse climate control.* Frontiers in Agronomy, 2025.
    [DOI](https://doi.org/10.3389/fagro.2025.1536998).
