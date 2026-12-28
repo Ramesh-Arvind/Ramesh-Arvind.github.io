@@ -1,79 +1,73 @@
 ---
 layout: page
 title: Curriculum Vitae
-subtitle: Updated November 2025. PDF version below.
+subtitle: Updated December 2026. PDF version below.
 permalink: /cv/
 ---
-**[Download the full CV as PDF](/assets/pdf/ramesh-arvind-cv.pdf).**
+**[Download the CV as PDF](/assets/pdf/ramesh-arvind-cv.pdf).**
+
+## Profile
+
+PhD researcher working on the monitoring and explanation of AI agents, agent
+teams and automatic controllers. I run open-weight language models, record and
+analyse their internal states, and test agents in repeated, controlled
+experiments. I work mainly in Python and PyTorch.
 
 ## Position
 
-**PhD Researcher (Wissenschaftlicher Mitarbeiter)**, Chair of Automatic Control
-and System Dynamics, Faculty of Electrical Engineering and Information
-Technology, **Technische Universität Chemnitz**, Germany.
-Advisor: Prof. Dr.-Ing. Stefan Streif. *September 2024 – present.*
+**Doctoral researcher**, Chair of Automatic Control and System Dynamics,
+**Technische Universität Chemnitz**, Germany. Advisor: Prof. Dr.-Ing. Stefan
+Streif. *June 2024 – present, first as research assistant.*
 
-Research on Explainable AI, mechanistic interpretability, and model predictive
-control, applied to controlled-environment agriculture.
+- **AI agents:** monitoring of silent failures with text, tool and activation
+  signals, and fair scoring of monitors (preprint, October 2026).
+- **Explainable control:** explanations for model predictive control in
+  greenhouses, buildings and chemical processes (ICML 2026).
+- **Language assistant:** a bilingual assistant that explains greenhouse
+  control to growers, engineers and managers.
+
+## Current projects (in progress)
+
+**Understanding decisions in agent teams.** When several agents plan together, it is hard to tell how a decision came about. I combine theory from control with experiments on language-model agents, so that people can ask a team for its reasons and check the answer.
+
+**Dependable agent teams.** A team of agents is only useful if people can rely on it when conditions get difficult. I develop tests that examine a team from the inside and go beyond its final score.
 
 ## Education
 
+**Doctoral studies (Dr.-Ing., in progress)**, Electrical Engineering and
+Information Technology, TU Chemnitz, Germany. *Since June 2024.*
+
 **MSc, Digital Transformation**, University of Applied Sciences and Arts
-Dortmund (Fachhochschule Dortmund), Germany. *July 2022 – May 2024.*
-Focus areas: Data Science, Digital Transformation, Business Intelligence.
+Dortmund, Germany. *June 2022 – April 2024.*
 
-**MTech, Computer Software Engineering**, Vellore Institute of Technology
-(VIT), India. *2013 – 2018.* CGPA 8.44 / 10.
+**MTech (integrated, five years), Software Engineering**, Vellore Institute of
+Technology, India. *2013 – 2018.*
 
-## Selected publications
+## Publications and preprints
 
-For the full list see the [Publications](/publications/) page or my
-[Google Scholar profile](https://scholar.google.com/citations?user=-3RuykYAAAAJ).
-
-1. **R. A. Naagarajan**, K. K. Sathyanarayanan, N. Bauer, S. Streif.
+1. **R. A. Naagarajan**, S. Streif. *Structural Baselines Matter for Agent
+   Failure Detection and Attribution.* Preprint, October 2026.
+   [arXiv:2610.16661](https://arxiv.org/abs/2610.16661).
+2. **R. A. Naagarajan**, Z. Wagner, S. Streif. *Hierarchical Causal Abduction:
+   A Foundation Framework for Explainable Model Predictive Control.* ICML 2026.
+   [arXiv:2605.10624](https://arxiv.org/abs/2605.10624).
+3. **R. A. Naagarajan**, K. K. Sathyanarayanan, N. Bauer, S. Streif.
    *Enhancing greenhouse management with interpretable AI: a natural-language
    interface for advanced and optimization-based control.* Smart Agricultural
-   Technology, August 2025. DOI:
-   [10.1016/j.atech.2025.101041](https://doi.org/10.1016/j.atech.2025.101041).
+   Technology, 2025.
+   [DOI](https://doi.org/10.1016/j.atech.2025.101041).
+4. **R. A. Naagarajan**, K. K. Sathyanarayanan, N. Bauer, S. Streif.
+   *Automated analysis and textual summarization of time-varying references in
+   advanced greenhouse climate control.* Frontiers in Agronomy, 2025.
+   [DOI](https://doi.org/10.3389/fagro.2025.1536998).
 
-2. **R. A. Naagarajan**, K. K. Sathyanarayanan, N. Bauer, S. Streif.
-   *Automated analysis and textual summarization of time-varying references
-   in advanced greenhouse climate control.* Frontiers in Agronomy, March 2025.
-   DOI: [10.3389/fagro.2025.1536998](https://doi.org/10.3389/fagro.2025.1536998).
+## Selected competitions (Kaggle)
 
-## Research and professional experience
-
-**Research Assistant (Wissenschaftliche Hilfskraft)**, Chair of Automatic
-Control and System Dynamics, TU Chemnitz. *September 2023 – August 2024.*
-Worked on Large Language Models and time-series analysis on the projects that
-became the 2025 publications.
-
-**Java Data Engineer**, Vaillant Group, Remscheid, Germany (remote).
-*July 2023 – May 2024.* Built and optimized a streamlined data acquisition
-pipeline from IoT sensors using Java, improving downstream data processing in
-Polarion.
-
-**Java Engineer**, Vaillant Group, Remscheid, Germany (hybrid).
-*September 2022 – July 2023.* Led the transition from a monolithic to a
-microservices architecture using Spring Boot and REST APIs. Improved a
-document upload pipeline by roughly 60%.
-
-**Java Software Developer**, Tata Consultancy Services, Chennai, India.
-*September 2018 – February 2022.* Built scalable Java applications using
-Spring Boot, Maven, microservices, Elasticsearch, and MongoDB.
-
-## Skills
-
-**Research areas:** Explainable AI · Mechanistic interpretability · Machine
-learning interpretability · Model predictive control · Causal time-series
-analysis · Controlled-environment agriculture.
-
-**Programming:** Python · Java · SQL · Spring Boot · REST APIs.
-
-**ML and data:** PyTorch, scikit-learn, pandas, NumPy, Elasticsearch, MongoDB,
-time-series analysis, statistical data analysis.
-
-**Visualization and BI:** Microsoft Power BI, Tableau (foundations).
+- **ARC Prize 2026, ARC-AGI-2:** 39th of 3,543 teams. An agent that writes and
+  tests its own programs. [Write-up](/blog/2026/arc-prize-2026-how-we-went-from-30-to-65/).
+- **Fake or Real: The Impostor Hunt in Texts (2025):** 30th of 992 teams.
+- **NVIDIA Nemotron Model Reasoning Challenge (2026):** 157th of 4,185 teams.
+- **Kaggriculture (2026), game agents:** 531st of 10,148 teams.
 
 ## Certifications
 

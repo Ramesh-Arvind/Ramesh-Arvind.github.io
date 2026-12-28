@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Blog
-subtitle: Notes from the bench. Mostly LLMs, interpretability, and control.
+subtitle: Notes on AI agents, control and explanations, written for readers from any field.
 permalink: /blog/
 ---
 <ul class="post-list">

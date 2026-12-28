@@ -9,6 +9,6 @@
   <p class="pub-abstract">{{ include.pub.abstract_short }}</p>
   <p class="pub-tags">
     {% for t in include.pub.tags %}<span class="tag">{{ t }}</span>{% endfor %}
-    <a class="pub-doi" href="{{ include.pub.url }}">DOI</a>
+    <a class="pub-doi" href="{{ include.pub.url }}">{{ include.pub.link_label | default: 'DOI' }}</a>
   </p>
 </article>

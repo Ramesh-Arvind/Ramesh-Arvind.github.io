@@ -1,48 +1,54 @@
 ---
 layout: page
 title: Research
-subtitle: Making controllers and models explain themselves.
+subtitle: Machines that decide for themselves, and people who need to understand them.
 permalink: /research/
 ---
-My research sits between control theory and machine learning. Modern
-optimization-based controllers, like model predictive control, are powerful but
-opaque. They make hundreds of trade-offs per step, and the people who actually
-operate the systems they govern, growers, plant operators, building managers,
-are usually left guessing why a particular decision was taken. I work on
-methods that turn those decisions into explanations a domain expert can
-inspect, challenge, and trust.
+More and more decisions are made by machines that plan ahead. A controller
+runs a greenhouse, an AI agent books a trip, and a team of agents shares a
+larger job. The people who depend on them often cannot tell why something was
+done, or whether it went wrong. I work on methods that let people ask, check
+and step in.
 
 ## Current threads
 
-**Language interfaces for control.** A natural-language layer that sits over a
-running MPC controller and answers operator questions in plain English,
-grounded in the optimizer's structure and a domain knowledge graph rather than
-free hallucination. This is the substrate of our 2025 *Smart Agricultural
-Technology* paper, applied first to greenhouses.
+**AI agents that fail silently.** An agent can stop halfway and still sound
+finished. We study how a monitor can notice this, including signals from
+inside the model, and how such monitors should be scored fairly.
+[Preprint](https://arxiv.org/abs/2610.16661),
+[plain-language post](/blog/2026/when-an-ai-agent-fails-silently/).
 
-**Causal reasoning over reference trajectories.** Reference signals in
-controlled-environment agriculture are time-varying and seasonal. We built an
-automated pipeline that decomposes them into components an operator can audit,
-using causal-discovery tools as the workhorse. This is the focus of our 2025
-*Frontiers in Agronomy* paper.
+**Teams of agents.** When several agents or controllers work together, a
+decision depends on what each member knows and tells the others. I am
+interested in how people can understand and oversee such teams. This work is
+in progress. [Background post](/blog/2026/from-one-controller-to-a-team-of-agents/).
 
-**Mechanistic interpretability in non-NLP settings.** I am exploring how the
-toolkit developed for understanding language models, probes, circuit analysis,
-activation patching, transfers to models that operate over physical systems.
-More on this soon.
+**Controllers that explain themselves.** Our ICML 2026 paper combines knowledge
+about physics, evidence from the controller's own calculation, and patterns in
+the data to explain decisions in greenhouses, buildings and chemical plants.
+[Paper](https://arxiv.org/abs/2605.10624),
+[walkthrough](/blog/2026/hierarchical-causal-abduction-walkthrough/).
 
-## Position in the field
+**What-if questions.** People want to know what would have happened with a
+different action. The answer has to take into account that the controller would
+have reacted. [Introduction](/blog/2026/what-would-have-happened-if/),
+[how to review an incident](/blog/2026/rerun-the-controller-after-an-incident/).
 
-A note on what this work is and is not. It is not a foundation-model
-paper, I do not train large models from scratch. It is not a pure
-benchmark paper, I am not chasing leaderboard numbers on standard NLP
-suites. It sits in a narrower place: the use of language models as
-auditable reasoning layers on top of optimisation-based controllers,
-evaluated against control-engineering criteria like faithfulness,
-stability, and operator utility rather than perplexity. The methods
-borrow from interpretability research and from causal inference, but
-the load-bearing layer underneath is still classical optimal control.
-That is the lineage I want the work to be read in.
+**Language assistants for operators.** Growers, engineers and managers can ask
+a greenhouse controller about its decisions in English or German.
+[Journal paper](https://doi.org/10.1016/j.atech.2025.101041),
+[lessons learned](/blog/2026/an-assistant-for-people-who-run-greenhouses/).
+
+**Looking inside language models.** I use probes, sparse autoencoders and
+targeted interventions to study what a model represents while it works.
+[Post](/blog/2026/mechinterp-reading-constraints/).
+
+## Competitions
+
+I use Kaggle competitions to test ideas about agents under hard limits on time
+and memory. The [CV](/cv/) lists selected results. There are write-ups of the
+[ARC Prize 2026](/blog/2026/arc-prize-2026-how-we-went-from-30-to-65/) and of the farming game
+[Kaggriculture](/blog/2026/what-a-farming-game-taught-me-about-copying/).
 
 ## Group context
 
@@ -58,18 +64,14 @@ support for energy and automation, and the automation of railway
 operations within the Smart Rail Connectivity Campus. Across these
 threads the group keeps the full cycle in view, from system modelling
 through robustness analysis to deployment on real hardware. My own
-thread sits inside the controlled-environment agriculture and
-AI-for-decision-support lines: I bring large language models,
-mechanistic interpretability, and causal discovery into the
-controller stack, and the optimisation and robustness machinery the
-group is known for stays as the load-bearing layer underneath.
+thread belongs to controlled-environment agriculture and AI for decision
+support.
 
 ## Why this matters
 
-The gap between a model that performs well on a benchmark and a model that an
-expert is willing to deploy in a working greenhouse, factory, or hospital is
-almost entirely about explanation. I think the next decade of applied ML will
-be defined less by raw capability and more by interpretability under
-distribution shift.
+A machine can do well in tests and still be unfit for a working greenhouse,
+factory or hospital. People there need to know what it did, why it did it, and
+when they should not rely on it. I want my work to make those three things
+easier to find out.
 
 For paper-level summaries, see [Publications](/publications/).

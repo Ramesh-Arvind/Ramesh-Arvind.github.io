@@ -1,3 +1,17 @@
+- key: naagarajan2026structural
+  title: "Structural Baselines Matter for Agent Failure Detection and Attribution"
+  authors: "Ramesh Arvind Naagarajan, Stefan Streif"
+  venue: "arXiv preprint 2610.16661"
+  year: 2026
+  month: October
+  url: "https://arxiv.org/abs/2610.16661"
+  link_label: "arXiv"
+  abstract_short: >-
+    AI agents can fail without any error message. The paper compares monitors
+    for such silent failures with very simple rules, and tests whether the
+    internal state of the model helps to notice a failed run.
+  tags: [AI Agents, Monitoring, Interpretability]
+
 - key: naagarajan2026hca
   title: "Hierarchical Causal Abduction: A Foundation Framework for Explainable Model Predictive Control"
   authors: "Ramesh Arvind Naagarajan, Zühal Wagner, Stefan Streif"
@@ -5,6 +19,7 @@
   year: 2026
   month: July
   url: "https://openreview.net/forum?id=22XF7II0Hd"
+  link_label: "OpenReview"
   abstract_short: >-
     A framework that unifies physics knowledge graphs, KKT optimisation
     evidence, and temporal causal discovery to produce human-interpretable

@@ -7,12 +7,11 @@ title: Home
     <h1>Ramesh Arvind Naagarajan</h1>
     <p class="lede">
       PhD researcher at the Chair of Automatic Control and System Dynamics,
-      TU Chemnitz. I work on explainable AI for control systems, using
-      large language models as reasoning interfaces over physical processes,
-      with mechanistic interpretability and causal discovery as the
-      load-bearing tools. My current testbed is greenhouse climate control,
-      a setting where the same controller has to satisfy a grower, an
-      agronomist, and an optimiser at the same time.
+      TU Chemnitz. I study how people can understand and oversee machines
+      that make their own decisions. This includes planning controllers in
+      greenhouses and buildings, AI agents that use tools, and teams of
+      agents. My tools are causal reasoning, monitoring, and looking inside
+      language models.
     </p>
     <p class="muted">
       I am part of the <a href="https://www.tu-chemnitz.de/etit/control/">Automatic Control and System Dynamics</a>
@@ -27,19 +26,19 @@ title: Home
 <section class="cards">
   <a class="card" href="/research/">
     <h3>Research</h3>
-    <p class="muted">Explainable model predictive control, causal reasoning, and language interfaces for engineers and operators.</p>
+    <p class="muted">AI agents and agent teams, monitoring, what-if questions, and controllers that explain themselves.</p>
   </a>
   <a class="card" href="/publications/">
     <h3>Publications</h3>
-    <p class="muted">Two journal papers in 2025 and a paper accepted at ICML 2026.</p>
+    <p class="muted">A paper at ICML 2026, two journal papers, and a new preprint on AI agents.</p>
   </a>
   <a class="card" href="/blog/">
     <h3>Writing</h3>
-    <p class="muted">Notes on LLMs, interpretability, and the messy middle between control theory and machine learning.</p>
+    <p class="muted">Plain-language notes on AI agents, control, and explanations.</p>
   </a>
   <a class="card" href="/cv/">
     <h3>CV</h3>
-    <p class="muted">Background, experience, and the path here. PDF and web versions.</p>
+    <p class="muted">Background, current projects and competitions. PDF and web versions.</p>
   </a>
 </section>
 
@@ -48,7 +47,7 @@ title: Home
 <section class="recent">
   <h2>Recent</h2>
   <ul class="post-list">
-    {% for post in site.posts limit:3 %}
+    {% for post in site.posts limit:5 %}
       <li>
         <p class="post-meta">{{ post.date | date: "%B %-d, %Y" }}</p>
         <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
